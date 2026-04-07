@@ -3,7 +3,7 @@
 **` Estudante e Desenvolvedor FullStack`**
 
 👋 Olá! Eu sou o Luiz Gabriel, estudante de Engenharia de Software na Universidade Católica de Brasília.
-Sou apaixonado por tecnologia e estou sempre explorando novas ideias e construindo projetos — atualmente focado no desenvolvimento full stack.
+Sou apaixonado por tecnologia e estou sempre explorando novas ideias e construindo projetos — atualmente focado no desenvolvimento front end.
 
 🚀 Gosto de aprender na prática, transformar ideias em código e evoluir constantemente como desenvolvedor.
 📱 Também compartilho meus projetos e um pouco da minha rotina no Instagram (https://www.instagram.com/luiz_gbriel07/).
