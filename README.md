@@ -1,86 +1,42 @@
-# 👩🏻‍💻 Luiz Gabriel Martins
+# Luiz Gabriel Martins Lisboa
 
-**` Estudante e Desenvolvedor FullStack`**
+Estudante de Engenharia de Software na Universidade Católica de Brasília (UCB), em constante aprendizado de Engenharia de Software e Inteligência Artificial.
 
-👋 Olá! Eu sou o Luiz Gabriel, estudante de Engenharia de Software na Universidade Católica de Brasília.
-Sou apaixonado por tecnologia e estou sempre explorando novas ideias e construindo projetos — atualmente focado no desenvolvimento front end.
+Tenho foco em Engenharia de Dados e Engenharia de Inteligência Artificial. Atualmente desenvolvo projetos utilizando COBOL, Python, SQL, C, C++ e C#, tendo COBOL como minha principal linguagem.
 
-🚀 Gosto de aprender na prática, transformar ideias em código e evoluir constantemente como desenvolvedor.
-📱 Também compartilho meus projetos e um pouco da minha rotina no Instagram (https://www.instagram.com/luiz_gbriel07/).
+Tenho interesse em modernização de sistemas legados, integração entre tecnologias tradicionais e soluções modernas de IA, buscando desenvolver sistemas eficientes, escaláveis e capazes de conectar diferentes gerações de tecnologia.
+
+## 🧑‍💻 Atualmente
+
+- 🎓 Estudante de Engenharia de Software — UCB
+- 💻 COBOL como linguagem principal
+- 🧠 Estudando Engenharia de Software e Inteligência Artificial
+- 📊 Interessado em Engenharia de Dados
+- 🚀 Desenvolvendo projetos práticos e aprimorando habilidades técnicas
+
+## 🛠️ Tecnologias e ferramentas
 
 <p align="left">
-    <a href="https://github.com/LuizGB-dev?tab=repositories&sort=stargazers">
-        <img 
-            alt="Total de estrelas" 
-            title="Total de estrelas GitHub" 
-            src="https://custom-icon-badges.demolab.com/github/stars/LuizGB-dev?color=55960c&style=for-the-badge&labelColor=488207&logo=star&label=estrelas"
-        />
-    </a>
-    <a href="https://github.com/LuizGB-dev?tab=followers">
-        <img 
-            alt="Seguidores" 
-            title="Me siga no GitHub" 
-            src="https://custom-icon-badges.demolab.com/github/followers/LuizGB-dev?color=236ad3&labelColor=1155ba&style=for-the-badge&logo=github&label=Seguidores&logoColor=white"
-        />
-    </a>
+  <img alt="COBOL" title="COBOL" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cobol/cobol-original.svg" />
+  <img alt="Python" title="Python" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" />
+  <img alt="SQL" title="SQL" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" />
+  <img alt="C" title="C" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" />
+  <img alt="C++" title="C++" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" />
+  <img alt="C#" title="C Sharp" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" />
+  <img alt="Git" title="Git" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" />
 </p>
 
----
+## ✨ Áreas de interesse
 
-### 🤖 Linguagens e Tecnologias
+- Modernização de sistemas legados
+- Sistemas corporativos em COBOL
+- Engenharia de Dados
+- Inteligência Artificial
+- Integração entre tecnologias tradicionais e soluções modernas
+- Desenvolvimento de sistemas eficientes e escaláveis
 
-<img 
-    align="left" 
-    alt="HTML"
-    title="HTML" 
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="CSS" 
-    title="CSS"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="JavaScript" 
-    title="JavaScript"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="Git" 
-    title="Git"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" 
-/>
+## 📫 Contato
 
-<br/>
-<br/>
-
-### 📊 Estatísticas
-
-<p>
-  <img 
-    align="left" 
-    alt="GitHub Stats" 
-    height="200" 
-    style="padding-right: 10px;" 
-    src="https://github-readme-stats.vercel.app/api?username=LuizGB-dev&show_icons=true&theme=tokyonight&include_all_commits-true&locale=pt-br"
-  />
-
-<img 
-      align="left" 
-      alt="GitHub Stats" 
-      height="200" 
-      src="https://github-readme-stats.vercel.app/api/top-langs/?username=LuizGB-dev&theme=tokyonitgh&layout=custom_title=Tecnologias&langs_count=9"
-  />
-
-</p>
+- [LinkedIn](https://www.linkedin.com/in/luizgabriel-ml)
+- [GitHub](https://github.com/LuizGB-dev)
+- E-mail: devluizgb17@gmail.com
